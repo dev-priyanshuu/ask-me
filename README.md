@@ -217,3 +217,8 @@ docker-compose.yml   local Weaviate
 - `text-embedding-3-small` + `gpt-4o-mini` keep costs low (full corpus generation is well
   under $0.10). Change the chat model anytime via `OPENAI_CHAT_MODEL` in `.env`.
 - Python 3.12 is recommended; if a dependency lacks wheels on 3.13/3.14, use a 3.12 venv.
+
+
+---
+
+Built by [Priyanshu Shukla](https://www.linkedin.com/in/priyanshu-shukla1217).
